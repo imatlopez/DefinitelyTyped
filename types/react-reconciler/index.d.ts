@@ -611,7 +611,7 @@ declare namespace ReactReconciler {
 
     type Lanes = number;
 
-    type Lane = number & { __LaneBrand: any };
+    type Lane = number;
 
     type Flags = number;
 
